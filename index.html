@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitácora Sara Delgado</title>
+        <link rel="icon" href="img/loguito.png">
+        <link rel="stylesheet" href="estillo.css"
+        type="text/css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@300&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+
+
+
+</head>
+
+
+<body>
+    <div>
+    <div id="banner">
+  <h4>¿Aceptas el uso completamente ético de nuestras cookies?</h4>
+  <div id="botones">
+    <button id="acepto">Acepto</button>
+    <button id="rechazo">"No" autorizo"</button>
+  </div>
+</div>
+
+<script>
+  const cookieChoice = localStorage.getItem('cookie-choice');
+  const banner = document.getElementById('cookie-banner');
+ 
+  if (cookieChoice) {
+    banner.style.display = 'none';
+  }
+ 
+  document.getElementById('acepto').addEventListener('click', () => {
+    localStorage.setItem('cookie-choice', 'accepted');
+    banner.style.display = 'none';
+    console.log("Cookies aceptadas");
+  });
+ 
+ 
+  document.getElementById('rechazo').addEventListener('click', () => {
+    localStorage.setItem('cookie-choice', 'rejected');
+    banner.style.display = 'none';
+    console.log("Cookies rechazadas");
+  });
+</script>
+</div>
+
+<header>
+    <div class="gatito">
+<img src="img/gatitoo.png" alt=""
+style="">
+    </div>
+
+
+</header>
+
+
+
+        <h1 id="inicio">
+        Bitácora
+    </h1>
+    
+    <div class="menu"
+       style="text-align: center; display: flex; flex-direction: row; justify-content: space-around;" >
+
+       <a href="#inicio"
+                    style="text-align: center;"
+                        style="display: inline;">Inicio</a>
+
+                    <a href="#parcial1"
+                    style="text-align: center;"
+                        style="display: inline;">Parcial I</a>
+
+                    <a href="#parcial2"
+                    style="text-align: center;"
+                        style="display: inline;">Parcial II</a>
+
+                    <a href="#proyecto2"
+                    style="text-align: center;"
+                        style="display: inline;">Proyecto II</a>
+
+                    <a href="#parcial3"
+                    style="text-align: center;"
+                        style="display: inline;">Parcial III</a>
+
+                    
+        
+    </div>
+
+    
+
+
+
+    <h2 id="parcial1">
+        Parcial I
+    </h2>
+
+<div  style="display: flex; justify-content: space-around; align-items: start;">
+   
+    <div class="uno"
+style="text-align: center;">
+    <h3>
+    1. Hipertexto, UX design y Prototipo
+    </h3>
+    <img src="img/arcane.jpg" alt=""
+    width="500px">
+</div>
+
+<div class="dos"
+style="text-align: center;">
+    <h3>
+    2. Práctica en Figma
+    </h3>
+    <img src="img/figma.png"
+    width="600px">
+</div>
+</div>
+    
+
+<div class="tres"
+style="text-align: center;">
+    <h3>
+    3. Diagrama DOM
+    </h3>
+    <img src="img/diagramadom.png"
+    width="600px">
+</div>
+
+<div class="cuatro"
+style="text-align: center;">
+<h3>
+        4. Introducción a HTML
+</h3>
+<img src="img/miprimerpagina.png"
+    width="600px"
+    style="display: inline;">
+<img src="img/ao3.jpg"
+    width="400px"
+    style="display: inline;">
+<img src="img/tetrisdiagrama.jpg"
+    width="400px"
+    style="text-align: center;">
+</div>
+
+<div class="cinco"
+style="text-align: center;">
+<h3>
+        5. Diagrama de Bitácora
+</h3>
+</h2>
+        <img src="img/bitacoradiagrama.jpg"
+    width="600px">
+</div>
+
+    <h2 id="parcial2">
+        Parcial II
+    </h2>
+
+<div class="seis"
+style="text-align: center;">
+<h3>
+        1. Bocetos
+</h3>
+<img src="img/boceto1.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/boceto2.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/boceto3.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/boceto4.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/boceto5.jpg" alt=""
+width="400px"
+style="display: inline;">
+</div>
+
+<div class="siete"
+style="text-align: center;">
+<h3>
+        2. Wireframes
+</h3>
+<img src="img/w1.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/w2.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/w3.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/w4.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/w5.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/w6.jpg" alt=""
+width="400px"
+style="display: inline;">
+</div>
+
+<div class="ocho"
+style="text-align: center;">
+<h3>
+        4. Logo
+</h3>
+<img src="img/logo oficial.png" alt=""
+width="600px"
+style="display: inline;">
+</div>
+
+<div class="nueve"
+style="text-align: center;">
+<h3>
+        5. Logo y Retículas
+</h3>
+<img src="img/logoreticula.jpg" alt=""
+width="500px"
+style="display: inline;">
+<img src="img/reticula ios.jpg" alt=""
+width="500px"
+style="display: inline;">
+</div>
+
+<div class="diez"
+style="text-align: center;">
+<h3>
+        6. MockUp de Alta Fidelidad
+</h3>
+<img src="img/mock1.jpg" alt=""
+width="500px"
+style="display: inline;">
+<img src="img/mock2.jpg" alt=""
+width="500px"
+style="display: inline;">
+<img src="img/mock3.jpg" alt=""
+width="500px"
+style="display: inline;">
+<img src="img/mock4.jpg" alt=""
+width="500px"
+style="display: inline;">
+</div>
+
+<div class="once"
+style="text-align: center;">
+<h2 id="proyecto2">
+        Proyecto Parcial II
+</h2>
+<img src="img/Mockup1.jpg" alt=""
+width="600px"
+style="display: inline;">
+<h3>
+    Presentación del Proyecto:  
+</h3>
+
+<h4>
+    <a href="img/Proyecto Parcial 2 Equipo 2.pdf">Descargar PDF AURA</a>
+</h4>
+
+<iframe src="img/Proyecto Parcial 2 Equipo 2.pdf" width="1000" height="500" frameborder="0"></iframe>
+
+
+
+<h3>
+Proyecto AURA:
+</h3>
+<h4>
+<a href="https://leticiab23.github.io/AURA3/">Ir a AURA</a>
+</h4>
+
+<iframe src="https://leticiab23.github.io/AURA3/" width="1100" height="600" frameborder="0"></iframe>
+
+</div>
+
+<h2 id="parcial3">
+        Parcial III
+    </h2>
+
+<div  class="colores">
+    <div class="hexa">
+        <h3>
+        Hexadecimal
+    </h3>
+    <h4>
+    El color hexadecimal (hex), es una representación de colores en formato numérico. Consta de seis caracteres (dígitos del 0 al 9 y letras de la A a la F) 
+    que indican la intensidad de los colores rojo, verde y azul en diferentes proporciones. 
+</h4>
+<img src="img/hex.png" alt=""
+width="400px"
+style="align-items: center;">
+
+</div>
+
+<div class="keywords">
+<h3>
+        Keywords
+</h3>
+<h4>
+    En CSS se definen más de 140 keywords, que son palabras clave para colores que puedes usar en lugar de 
+    rgb, hsl o hexadecimal. Las keywords son palabras en ingles, como: pink, lightpink, lavenderblush, crimson, etc.
+</h4>
+<img src="img/key.png" alt=""
+width="400px"
+style="align-items: center;">
+</div>
+
+<div class="rgb">
+<h3>
+        RGB
+</h3>
+<h4>
+    El RGB es un sistema de color basado en la mezcla aditiva de tres colores primarios: Rojo (Red), Verde (Green) 
+    y Azul (Blue). Es un sistema utilizado en dispositivos que emiten luz, como  
+    monitores, televisores, cámaras y otros dispositivos electrónicos
+</h4>
+<img src="img/rgb.png" alt=""
+width="400px"
+style="align-items: center;">
+</div>
+</div>
+
+<div  style="display: flex; justify-content: center; ">
+<div class="rgba">
+        <h3>
+        RGBa
+    </h3>
+    <h4>
+    RGBA es un modelo de color utilizado en el desarrollo web, particularmente en CSS3, para definir colores 
+    con un canal adicional de transparencia (u opacidad). Amplía el modelo RGB tradicional
+    añadiendo un canal Alfa, que controla el nivel de transparencia del color.
+</h4>
+<img src="img/rgba.png" alt=""
+width="400px"
+style="align-items: center;">
+</div>
+
+<div class="hsl">
+        <h3>
+        HSL
+    </h3>
+    <h4>
+    HSL son las siglas de Hue (matiz), Saturation (saturación) y Lightness (luminosidad). 
+    Es un modelo de color que representa colores de manera intuitiva, permitiendo manipular y describir colores 
+    en el desarrollo web y en diseño gráfico digital.
+</h4>
+<img src="img/hsl.png" alt=""
+width="400px"
+style="align-items: center;">
+</div>
+
+<div class="hsla">
+        <h3>
+        HSLa
+    </h3>
+    <h4>
+    Al igual que con el sistema RGBa, HSLa son las siglas de Hue (matiz), Saturation (saturación) y Lightness (luminosidad), agregándole un canal Alfa (a).
+    Controlando la transparencia de color.
+</h4>
+<img src="img/hsla.png" alt=""
+width="400px"
+style="align-items: center;">
+</div>
+
+</div>
+
+<h3>
+        Ejemplos de animación
+</h3>
+
+<h4>1. Movimiento (translateX)</h4>
+    <div class="contenedor">
+        <div id="caja" class="mover">Mover</div>
+    </div>
+ 
+    <h4>2. Escala (scale)</h4>
+    <div class="contenedor">
+        <div id="caja" class="escalar">Escalar</div>
+    </div>
+ 
+    <h4>3. Rotación (rotate)</h4>
+    <div class="contenedor">
+        <div id="caja" class="rotar">Rotar</div>
+    </div>
+ 
+    <h4>4. Cambio de Color (background-color)</h4>
+    <div class="contenedor">
+        <div id="caja" class="color">Color</div>
+    </div>
+
+<div class="perfiles">
+    
+<div class="cotizacion">
+    <h3 >
+Cotizacion AURA:
+</h3>
+  <iframe src="img/Cotizacion aura.pdf" class="cotizacion" width="700" height="500"></iframe>
+</div>
+    
+<div class="cotizacion">
+    <h3 >
+Perfiles de Usuario AURA:
+</h3>
+  <iframe src="img/Proyecto pacial 2 Diseño de una página AURA.pdf.pdf" class="cotizacion" width="1000" height="500"></iframe>
+</div>
+</div>
+
+
+    <h3 id="espacio">¡Mira este gatito!</h3>
+
+<div class="gatillo">
+<img src="img/gatillo1.png" alt="" width="500">
+</div>
+
+
+<div class="formulario">
+
+
+    <form onsubmit="mensaje(event)">
+        <label for="name">¿Qué nombre sugieres para el gatito?</label><br>
+        <input type="text" id="name" value=""  placeholder="ej. Misifus, porque así se llamaba una mascota...">
+        <input type="submit" value="Enviar">
+    </form>
+    <script>
+function mensaje(event) {
+  event.preventDefault();
+  alert(`¡Lindo nombre!`);
+}
+</script>
+
+    </div>
+<h2>
+    Filtros
+</h2>
+<div class="filtros">
+    <img class="im1" src="img/cat.jpg" alt="" style="width: 420px;">
+    <img class="im2" src="img/cat.jpg" alt="" style="width: 420px;">
+    <img class="im3" src="img/cat.jpg" alt="" style="width: 420px;">
+
+</div>
+<div class="filtrosdos">
+    <img class="im4" src="img/cat.jpg" alt="" style="width: 420px;">
+    <img class="im5" src="img/cat.jpg" alt="" style="width: 420px;">
+    <img class="im6" src="img/cat.jpg" alt="" style="width: 420px;">
+
+</div>
+
+
+
+
+ 
+    <!--https://icons.getbootstrap.com/-->
+ 
+    <div class="parallax"></div>
+
+
+    <h2 >
+Parcial 3 - Pitch parte I
+</h2>
+<div class="pitch1"></div>
+  <iframe src="img/Proyecto pacial 2 Diseño de una página AURA.pdf" class="cotizacion" width="1000" height="500"></iframe>
+</div>
+
+    
+    <div class="final">
+        <h2>¡Gracias por llegar hasta aquí!</h2>
+    </div>
+
+    
+<div class="clima">
+<h3>
+    Anexo: Clima actual <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-sun" viewBox="0 0 16 16">
+  <path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-cloud-rain" viewBox="0 0 16 16">
+  <path d="M4.158 12.025a.5.5 0 0 1 .316.633l-.5 1.5a.5.5 0 0 1-.948-.316l.5-1.5a.5.5 0 0 1 .632-.317m3 0a.5.5 0 0 1 .316.633l-1 3a.5.5 0 0 1-.948-.316l1-3a.5.5 0 0 1 .632-.317m3 0a.5.5 0 0 1 .316.633l-.5 1.5a.5.5 0 0 1-.948-.316l.5-1.5a.5.5 0 0 1 .632-.317m3 0a.5.5 0 0 1 .316.633l-1 3a.5.5 0 1 1-.948-.316l1-3a.5.5 0 0 1 .632-.317m.247-6.998a5.001 5.001 0 0 0-9.499-1.004A3.5 3.5 0 1 0 3.5 11H13a3 3 0 0 0 .405-5.973M8.5 2a4 4 0 0 1 3.976 3.555.5.5 0 0 0 .5.445H13a2 2 0 0 1 0 4H3.5a2.5 2.5 0 1 1 .605-4.926.5.5 0 0 0 .596-.329A4 4 0 0 1 8.5 2"/>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-cloud-sun" viewBox="0 0 16 16">
+  <path d="M7 8a3.5 3.5 0 0 1 3.5 3.555.5.5 0 0 0 .624.492A1.503 1.503 0 0 1 13 13.5a1.5 1.5 0 0 1-1.5 1.5H3a2 2 0 1 1 .1-3.998.5.5 0 0 0 .51-.375A3.5 3.5 0 0 1 7 8m4.473 3a4.5 4.5 0 0 0-8.72-.99A3 3 0 0 0 3 16h8.5a2.5 2.5 0 0 0 0-5z"/>
+  <path d="M10.5 1.5a.5.5 0 0 0-1 0v1a.5.5 0 0 0 1 0zm3.743 1.964a.5.5 0 1 0-.707-.707l-.708.707a.5.5 0 0 0 .708.708zm-7.779-.707a.5.5 0 0 0-.707.707l.707.708a.5.5 0 1 0 .708-.708zm1.734 3.374a2 2 0 1 1 3.296 2.198q.3.423.516.898a3 3 0 1 0-4.84-3.225q.529.017 1.028.129m4.484 4.074c.6.215 1.125.59 1.522 1.072a.5.5 0 0 0 .039-.742l-.707-.707a.5.5 0 0 0-.854.377M14.5 6.5a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1z"/>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-wind" viewBox="0 0 16 16">
+  <path d="M12.5 2A2.5 2.5 0 0 0 10 4.5a.5.5 0 0 1-1 0A3.5 3.5 0 1 1 12.5 8H.5a.5.5 0 0 1 0-1h12a2.5 2.5 0 0 0 0-5m-7 1a1 1 0 0 0-1 1 .5.5 0 0 1-1 0 2 2 0 1 1 2 2h-5a.5.5 0 0 1 0-1h5a1 1 0 0 0 0-2M0 9.5A.5.5 0 0 1 .5 9h10.042a3 3 0 1 1-3 3 .5.5 0 0 1 1 0 2 2 0 1 0 2-2H.5a.5.5 0 0 1-.5-.5"/>
+</svg>
+</h3>
+
+    <a class="weatherwidget-io" href="https://forecast7.com/es/31d69n106d42/ciudad-juarez/" data-label_1="CIUDAD JUÁREZ" data-label_2="Chihuahua" data-mode="Current" data-theme="original" data-basecolor="" data-textcolor="#3d3631" >CIUDAD JUÁREZ 12 nov 2025</a>
+<script>
+!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+</script>
+
+</div>
+
+
+</body>
+</html>
+
+
+
+
+<footer>
+    <p>
+        Sara Michelle Delgado Vega
+    </p>
+    <p>
+        Universidad Autónoma de Ciudad Juárez
+    </p>
+        <p>
+        Bitácora - Diseño Web
+    </p>
+    
+</footer>
+
+</body>
+</html>
